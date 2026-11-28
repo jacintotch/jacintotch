@@ -71,7 +71,7 @@ current_operation: "Developing real-time incident response pipelines with Wazuh 
 
 ## 🏆 COMBAT DECORATIONS & RECOGNITION
 
-* **🥇 National Champion** — 12th Namibian National Cybersecurity Challenge (NNCSC) | NUST Team A (2025)
+* **🥇 National Champion** — 12th Namibian National Cybersecurity Challenge (NNCSC) | NUST Team A (2026)
 * **🥇 Best Team Defender** — 11th Namibian National Cybersecurity Challenge (NNCSC) (2025)
 * **🥉 3rd Place** — NUST Annual Programming Competition (2024)
 * **📜 Verified Credentials** — Fortinet Certified Associate & Credly Badged Professional
