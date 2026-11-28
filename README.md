@@ -2,7 +2,7 @@
 
 # <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px"> JACINTO TCHAYEVALA
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00F700&center=true&vCenter=true&width=600&lines=SOC+Analyst;Cybersecurity+Specialist;System+Administrator;Software+Developer;CTF+Player;Security+Researcher" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=00F700&center=true&vCenter=true&width=600&lines=SOC+Analyst;Cybersecurity+Specialist;12th+NNCSC+National+Champion;Software+Developer;CTF+Player;Security+Researcher" alt="Typing SVG" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jacinto-tchayevala-75aa311aa)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:celestinojcj@gmail.com)
@@ -14,7 +14,6 @@
 </div>
 
 ---
-
 
 ### 🚀 CURRENT FOCUS:
 - 🔍 **Security Monitoring**: Real-time threat detection and incident analysis at NUST SOC
@@ -44,6 +43,7 @@
 </div>
 
 **📈 Security Impact:** Fortified organizational defense infrastructure and established robust incident response protocols.
+
 ---
 
 ## 🏆 AWARDS & ACHIEVEMENTS
@@ -52,10 +52,26 @@
 
 | 🏅 Award | 🎯 Achievement | 📅 Year |
 |---------|---------------|---------|
+| 🥇 **National Champion** | 12th Namibian National Cybersecurity Challenge (NNCSC) - NUST Team A | 2025 |
+| 🥇 **Best Team Defender** | 11th Namibian National Cybersecurity Challenge (NNCSC) | 2025 |
 | 🥉 **3rd Place** | NUST Annual Programming Competition | 2024 |
-| 🥇 **Best Team Defender** | 11th Namibian National Cybersecurity Challenge | 2025 |
 | 🎓 **Academic Excellence** | BSc Cybersecurity @ NUST | Ongoing |
 | 🛡️ **SOC Operations** | Real-world security monitoring experience | 2025 |
+
+</div>
+
+---
+
+## 🛠️ KEY FEATURED PROJECTS
+
+<div align="center">
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[SOC Operations Platform](https://github.com/jacintotch)** | Integrated 24/7 Security Operations Center solution connecting Wazuh (SIEM) and TheHive | Python, FastAPI, React, Wazuh |
+| **[Compliance Scanner](https://github.com/jacintotch)** | Automated security auditing and compliance assessment tool | Python, Bash, Docker |
+| **[Pentest Analyzer](https://github.com/jacintotch)** | Automated penetration testing report parser and database analyzer | Python, SQLite, HTML Reports |
+| **[Proteção do Ubuntu](https://github.com/jacintotch)** | Hardening scripts and security baseline configuration framework | Bash, Linux Security |
 
 </div>
 
@@ -68,13 +84,13 @@
 ### 🔧 PROGRAMMING & SCRIPTING
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### 🛡️ CYBERSECURITY & SECURITY OPERATIONS
-![Security Monitoring](https://img.shields.io/badge/Security_Monitoring-00C853?style=for-the-badge&logo=security&logoColor=white)
+![SIEM / Wazuh](https://img.shields.io/badge/Wazuh_SIEM-007ACC?style=for-the-badge&logo=wazuh&logoColor=white)
 ![Incident Response](https://img.shields.io/badge/Incident_Response-FF5722?style=for-the-badge&logo=alert&logoColor=white)
 ![Threat Modeling](https://img.shields.io/badge/Threat_Modeling-D32F2F?style=for-the-badge&logo=shield&logoColor=white)
 ![Cryptography](https://img.shields.io/badge/Cryptography-1976D2?style=for-the-badge&logo=key&logoColor=white)
@@ -87,50 +103,10 @@
 ![AWS Route 53](https://img.shields.io/badge/AWS_Route_53-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Networking](https://img.shields.io/badge/Networking-0071C5?style=for-the-badge&logo=cisco&logoColor=white)
 
-### 📚 CORE COMPETENCIES
-![Data Structures](https://img.shields.io/badge/Data_Structures-512BD4?style=for-the-badge&logo=databricks&logoColor=white)
-![Algorithms](https://img.shields.io/badge/Algorithms-FF6F00?style=for-the-badge&logo=algolia&logoColor=white)
-![OOP](https://img.shields.io/badge/OOP-007396?style=for-the-badge&logo=java&logoColor=white)
-![Automation](https://img.shields.io/badge/Automation-00897B?style=for-the-badge&logo=ansible&logoColor=white)
-
 </div>
 
 ---
-
-## 🌍 LANGUAGES
-
-<div align="center">
-
-| Language | Proficiency Level |
-|----------|------------------|
-| 🇬🇧 **English** | Advanced (C2) |
-| 🇵🇹 **Portuguese** | Proficient (C2) |
-
-</div>
-
----
-
-## 📈 GITHUB ANALYTICS
-
-<div align="center">
-
-### 📈 Contribution Activity Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jacintotch&bg_color=0d1117&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" width="90%"/>
+  <i>"Defending systems, automating security, and building a safer digital future." 🛡️</i>
 </p>
-
-</div>
-
-<div align="center">
-Built with 💚 by Jacinto Tchayevala | SOC Analyst | Cybersecurity Enthusiast
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&text=Thanks%20For%20Visiting!&fontSize=35&fontColor=fff&animation=twinkling&fontAlignY=65" width="100%"/>
-
-</div>
-
