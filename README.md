@@ -51,6 +51,28 @@
 
 ---
 
+### 🎖️ CERTIFICATIONS & VERIFIED CREDENTIALS
+
+<p align="center">
+  <a href="https://www.credly.com/users/jacinto-tchayevala.1a95d34c/badges">
+    <img src="https://img.shields.io/badge/Fortinet-Certified_Associate_(FCA)-blue?style=for-the-badge&logo=fortinet&logoColor=white" alt="FCA">
+  </a>
+  <a href="https://www.credly.com/users/jacinto-tchayevala.1a95d34c/badges">
+    <img src="https://img.shields.io/badge/ISACA-CRISC_(In_Progress)-green?style=for-the-badge&logo=isaca&logoColor=white" alt="CRISC">
+  </a>
+  <a href="https://www.credly.com/users/jacinto-tchayevala.1a95d34c/badges">
+    <img src="https://img.shields.io/badge/Credly-Verified_Badges-orange?style=for-the-badge&logo=credly&logoColor=white" alt="Credly Badges">
+  </a>
+</p>
+
+| Certification / Credential | Issuer / Authority | Status / Scope | Verification / Link |
+| :--- | :--- | :--- | :--- |
+| **Fortinet Certified Associate (FCA)** | Fortinet Training Institute | ✅ Active Certification | [Credly Badge](https://www.credly.com/users/jacinto-tchayevala.1a95d34c/badges) |
+| **Certified in Risk and Information Systems Control (CRISC)** | ISACA | 🔄 In Progress | [ISACA Member](https://www.isaca.org) |
+| **Cybersecurity Fundamentals & Threat Operations** | NUST / NNCSC | 🥇 Specialized Training | [Credly Profile](https://www.credly.com/users/jacinto-tchayevala.1a95d34c/badges) |
+
+---
+
 ### 📊 TELEMETRY & GITHUB METRICS
 
 <p align="center">
