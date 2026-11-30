@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jacinto Tchayevala — Certifications & Tactical Portfolio</title>
+    <style>
+        :root {
+            --bg-primary: #07090e;
+            --bg-secondary: #0f172a;
+            --bg-card: rgba(30, 41, 59, 0.7);
+            --border-color: rgba(56, 189, 248, 0.2);
+            --accent-blue: #38bdf8;
+            --accent-green: #22c55e;
+            --accent-orange: #f97316;
+            --accent-purple: #a855f7;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-primary);
+            color: var(--text-main);
+            font-family: var(--font-family);
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem 1rem;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(56, 189, 248, 0.05) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(168, 85, 247, 0.05) 0%, transparent 40%);
+        }
+
+        .container {
+            max-width: 1000px;
+            width: 100%;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        .avatar-badge {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            margin: 0 auto 1rem;
+            box-shadow: 0 0 25px rgba(56, 189, 248, 0.3);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            letter-spacing: -0.025em;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(to right, #38bdf8, #818cf8, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.6rem 1.2rem;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            background: var(--bg-secondary);
+            color: var(--text-main);
+            border: 1px solid var(--border-color);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            border-color: var(--accent-blue);
+            box-shadow: 0 4px 20px rgba(56, 189, 248, 0.2);
+        }
+
+        section-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 0.75rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1.75rem;
+            backdrop-filter: blur(12px);
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--accent-blue), var(--accent-purple));
+            opacity: 0.7;
+            transition: opacity 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(56, 189, 248, 0.5);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5), 0 0 20px rgba(56, 189, 248, 0.15);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 1rem;
+        }
+
+        .badge {
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 0.3rem 0.75rem;
+            border-radius: 20px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .badge.active {
+            background: rgba(34, 197, 94, 0.15);
+            color: var(--accent-green);
+            border: 1px solid rgba(34, 197, 94, 0.3);
+        }
+
+        .badge.progress {
+            background: rgba(249, 115, 22, 0.15);
+            color: var(--accent-orange);
+            border: 1px solid rgba(249, 115, 22, 0.3);
+        }
+
+        .badge.champion {
+            background: rgba(168, 85, 247, 0.15);
+            color: var(--accent-purple);
+            border: 1px solid rgba(168, 85, 247, 0.3);
+        }
+
+        .card h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 0.3rem;
+            color: #ffffff;
+        }
+
+        .issuer {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+            font-weight: 500;
+        }
+
+        .skills-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1.25rem;
+        }
+
+        .skill-tag {
+            font-size: 0.75rem;
+            background: rgba(15, 23, 42, 0.8);
+            color: var(--accent-blue);
+            padding: 0.25rem 0.6rem;
+            border-radius: 6px;
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            font-family: monospace;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            margin-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: 1.5rem;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="avatar-badge">🛡️</div>
+            <h1>Jacinto Tchayevala</h1>
+            <p class="subtitle">Cybersecurity Specialist @ BPI Technologies | SOC & Threat Detection | GRC & Risk</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/jacintotchayevala-75aa311aa" target="_blank" class="btn">LinkedIn Profile</a>
+                <a href="https://www.credly.com/users/jacinto-tchayevala.1a95d34c/badges" target="_blank" class="btn">Credly Badges</a>
+                <a href="mailto:celestinojcj@gmail.com" class="btn">Direct Contact</a>
+            </div>
+        </header>
+
+        <main>
+            <h2 style="font-size: 1.5rem; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.5rem;">
+                <span>🏆</span> Certifications & Verified Credentials
+            </h2>
+
+            <div class="grid">
+                <!-- Card 1 -->
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Fortinet Certified Associate</h3>
+                        <span class="badge active">🟢 Active</span>
+                    </div>
+                    <div class="issuer">Fortinet Training Institute • FCA</div>
+                    <p style="font-size: 0.950rem; color: var(--text-muted);">
+                        Validated expertise in foundational network security concepts, firewall operations, and enterprise threat defense architecture.
+                    </p>
+                    <div class="skills-tags">
+                        <span class="skill-tag">Network Security</span>
+                        <span class="skill-tag">Firewalls</span>
+                        <span class="skill-tag">Threat Defense</span>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card">
+                    <div class="card-header">
+                        <h3>CRISC Certification</h3>
+                        <span class="badge progress">🔄 In Progress</span>
+                    </div>
+                    <div class="issuer">ISACA • Risk & Information Systems Control</div>
+                    <p style="font-size: 0.950rem; color: var(--text-muted);">
+                        Advanced governance framework studies focused on IT risk assessment, control monitoring, and regulatory compliance.
+                    </p>
+                    <div class="skills-tags">
+                        <span class="skill-tag">IT Governance</span>
+                        <span class="skill-tag">Risk Assessment</span>
+                        <span class="skill-tag">COBIT / ISO</span>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card">
+                    <div class="card-header">
+                        <h3>NNCSC National Champion</h3>
+                        <span class="badge champion">🥇 12th Edition</span>
+                    </div>
+                    <div class="issuer">Namibian National Cybersecurity Challenge (2026) • NUST Team A</div>
+                    <p style="font-size: 0.950rem; color: var(--text-muted);">
+                        First-place victory demonstrating elite tactical problem-solving, real-time incident response, and CTF defense under extreme pressure.
+                    </p>
+                    <div class="skills-tags">
+                        <span class="skill-tag">Incident Response</span>
+                        <span class="skill-tag">CTF Triage</span>
+                        <span class="skill-tag">Defensive Strategy</span>
+                    </div>
+                </div>
+            </div>
+
+            <h2 style="font-size: 1.5rem; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.5rem;">
+                <span>🎓</span> Academic & Professional Milestones
+            </h2>
+
+            <div class="grid">
+                <div class="card">
+                    <div class="card-header">
+                        <h3>BSc Computer Science (Cybersecurity)</h3>
+                        <span class="badge active">🎓 Expected Nov 2026</span>
+                    </div>
+                    <div class="issuer">Namibia University of Science and Technology (NUST)</div>
+                    <p style="font-size: 0.950rem; color: var(--text-muted);">
+                        Rigorous academic foundation spanning secure software engineering, cryptography, network architecture, and security operations.
+                    </p>
+                    <div class="skills-tags">
+                        <span class="skill-tag">Cybersecurity</span>
+                        <span class="skill-tag">Algorithms</span>
+                        <span class="skill-tag">Systems Architecture</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Best Team Defender</h3>
+                        <span class="badge champion">🥇 11th Edition</span>
+                    </div>
+                    <div class="issuer">NNCSC 2025 • NUST</div>
+                    <p style="font-size: 0.950rem; color: var(--text-muted);">
+                        Recognized for superior defensive hardening, rapid threat detection, and log analysis during national cyber defense simulations.
+                    </p>
+                    <div class="skills-tags">
+                        <span class="skill-tag">Hardening</span>
+                        <span class="skill-tag">SIEM Analysis</span>
+                        <span class="skill-tag">Log Triage</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>"Defending systems, automating security, and building a safer digital future." 🛡️</p>
+            <p style="margin-top: 0.5rem; font-size: 0.75rem; color: var(--text-muted);">© 2026 Jacinto Tchayevala • Secure Operations Perimeter</p>
+        </footer>
+    </div>
+
+</body>
+</html>
